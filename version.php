@@ -24,12 +24,12 @@
  */
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version    = 2025011400;
+$plugin->version    = 2017050900;
 $plugin->requires   = 2020060900; // Moodle 3.9 and above.
 $plugin->component  = 'block_multicourse_navigation';
 $plugin->maturity   = MATURITY_STABLE;
-$plugin->release    = '4.5.0 (Build 2025011400)';
-$plugin->supported = [401, 405];
+$plugin->release    = '3.9.0 (Build 2017050900)';
+$plugin->supported = [39,311];
 
 // Non moodle attributes.
-$plugin->codeincrement = '4.5.0000';
+$plugin->codeincrement = '3.9.0000';
